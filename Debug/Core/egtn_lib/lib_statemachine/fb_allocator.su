@@ -1,0 +1,8 @@
+fb_allocator.c:35:14:ALLOC_NewBlock	24	static
+fb_allocator.c:62:13:ALLOC_Push	24	static
+fb_allocator.c:84:14:ALLOC_Pop	24	static
+fb_allocator.c:107:6:ALLOC_Init	4	static
+fb_allocator.c:115:6:ALLOC_Term	4	static
+fb_allocator.c:123:7:ALLOC_Alloc	24	static
+fb_allocator.c:163:7:ALLOC_Calloc	32	static
+fb_allocator.c:188:6:ALLOC_Free	24	static

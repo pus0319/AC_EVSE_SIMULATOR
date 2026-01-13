@@ -1,0 +1,7 @@
+egtn_lib_u8queue.c:11:6:EGTN_LIB_U8QUEUE_comFlush	16	static
+egtn_lib_u8queue.c:18:10:EGTN_LIB_U8QUEUE_comLen	24	static
+egtn_lib_u8queue.c:33:9:read_ringbuffer	24	static
+egtn_lib_u8queue.c:55:9:EGTN_LIB_U8QUEUE_get_byte	16	static
+egtn_lib_u8queue.c:60:10:EGTN_LIB_U8QUEUE_get_word	24	static
+egtn_lib_u8queue.c:74:6:EGTN_LIB_U8QUEUE_inc_pointer	16	static
+egtn_lib_u8queue.c:79:6:EGTN_LIB_U8QUEUE_push_ring	16	static

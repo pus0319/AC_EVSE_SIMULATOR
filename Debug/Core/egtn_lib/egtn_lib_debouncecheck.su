@@ -1,0 +1,4 @@
+egtn_lib_debouncecheck.c:12:6:EGTN_LIB_DEBOUNCECHECK_init	24	static
+egtn_lib_debouncecheck.c:21:6:EGTN_LIB_DEBOUNCECHECK_push	16	static
+egtn_lib_debouncecheck.c:26:6:EGTN_LIB_DEBOUNCECHECK_shift	24	static
+egtn_lib_debouncecheck.c:35:9:EGTN_LIB_DEBOUNCECHECK_compare	24	static

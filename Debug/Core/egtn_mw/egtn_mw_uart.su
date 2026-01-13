@@ -1,0 +1,5 @@
+egtn_mw_uart.c:11:6:EGTN_MW_UART_tx01	16	static
+egtn_mw_uart.c:16:6:EGTN_MW_UART_tx03	16	static
+egtn_mw_uart.c:23:6:EGTN_MW_UART_tx04	16	static
+egtn_mw_uart.c:28:6:EGTN_MW_UART_tx05	16	static
+egtn_mw_uart.c:35:6:EGTN_MW_UART_tx09	16	static

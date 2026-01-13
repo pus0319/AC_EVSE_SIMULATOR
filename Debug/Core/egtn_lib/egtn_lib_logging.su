@@ -1,0 +1,3 @@
+egtn_lib_logging.c:22:6:EGTN_LIB_LOGGING_enable_printf	4	static
+egtn_lib_logging.c:27:6:EGTN_LIB_LOGGING_disable_printf	4	static
+egtn_lib_logging.c:32:5:_write	40	static,ignoring_inline_asm

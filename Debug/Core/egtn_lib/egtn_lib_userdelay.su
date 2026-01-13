@@ -1,0 +1,7 @@
+egtn_lib_userdelay.c:15:6:EGTN_LIB_USERDELAY_tickcount	4	static
+egtn_lib_userdelay.c:20:10:EGTN_LIB_USERDLEAY_gettick	4	static
+egtn_lib_userdelay.c:25:6:EGTN_LIB_USERDELAY_set	24	static
+egtn_lib_userdelay.c:44:14:EGTN_LIB_USERDELAY_start	16	static
+egtn_lib_userdelay.c:59:6:EGTN_LIB_USERDELAY_stop	16	static
+egtn_lib_userdelay.c:64:15:CheckDelayValue	24	static
+egtn_lib_userdelay.c:82:14:EGTN_LIB_USERDELAY_isfired	16	static

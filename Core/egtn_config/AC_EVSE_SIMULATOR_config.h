@@ -1,0 +1,38 @@
+/*
+ * AC_EVSE_SIMULATOR_config.h
+ *
+ *  Created on: 2025. 7. 31.
+ *      Author: USER
+ */
+
+#ifndef EGTN_CONFIG_AC_EVSE_SIMULATOR_CONFIG_H_
+#define EGTN_CONFIG_AC_EVSE_SIMULATOR_CONFIG_H_
+
+
+/*
+ * AC_EVSE_SIMULATOR
+ *
+ * UART1(RS232) : EOL(GUI PC)
+ * UART3(RS485) : EVCC
+ * UART4(RS232) : DEBUG_SUMULATOR
+ * UART5(RS485) : INPUT_PM
+ * UART9(TTL) : AC EVSE
+ *
+ * CAN1 : EVCC
+ *
+ *
+ */
+
+#define EGTN_ON 		0x01
+#define EGTN_OFF		0x00
+#define EGTN_CONTINUE	0x02
+
+#define EGTN_TRUE 		0x01
+#define EGTN_FALSE		0x00
+
+#define AC_EVSE_SIMUL_VERSION	"S0010101"
+
+
+#define _AC_LEAKAGE_CURRENT_ACTIVE_IS_SKIP_	1
+
+#endif /* EGTN_CONFIG_AC_EVSE_SIMULATOR_CONFIG_H_ */

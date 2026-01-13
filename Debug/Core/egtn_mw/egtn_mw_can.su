@@ -1,0 +1,4 @@
+egtn_mw_can.c:18:6:EGTN_MW_CAN_secc01Start	8	static
+egtn_mw_can.c:49:6:EGTN_MW_CAN_secc01Stop	8	static
+egtn_mw_can.c:54:6:EGTN_MW_CAN_secc01SndData	16	static
+egtn_mw_can.c:61:6:HAL_CAN_RxFifo0MsgPendingCallback	16	static

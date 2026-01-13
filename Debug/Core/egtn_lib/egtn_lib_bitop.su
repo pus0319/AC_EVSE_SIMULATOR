@@ -1,0 +1,6 @@
+egtn_lib_bitop.c:12:9:EGTN_LIB_BITOP_ext_u16_to_u8one	24	static
+egtn_lib_bitop.c:19:9:EGTN_LIB_BITOP_ext_u32_to_u8one	24	static
+egtn_lib_bitop.c:26:10:EGTN_LIB_BITOP_combi_u8two_to_u16	24	static
+egtn_lib_bitop.c:37:10:EGTN_LIB_BITOP_combi_u8four_to_u32	40	static
+egtn_lib_bitop.c:50:7:EGTN_LIB_BITOP_bcd_to_short	16	static
+egtn_lib_bitop.c:55:14:EGTN_LIB_BITOP_bcd_to_uint	16	static

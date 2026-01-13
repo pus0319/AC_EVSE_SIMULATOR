@@ -1,0 +1,3 @@
+egtn_mw_it.c:22:6:EGTN_MW_IT_init	8	static
+egtn_mw_it.c:41:6:HAL_UART_RxCpltCallback	16	static
+egtn_mw_it.c:83:6:HAL_TIM_PeriodElapsedCallback	16	static

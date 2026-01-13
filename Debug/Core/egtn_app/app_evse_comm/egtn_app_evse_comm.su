@@ -1,0 +1,10 @@
+egtn_app_evse_comm.c:9:6:EGTN_APP_EVSECOMM_logbuf_flush	8	static
+egtn_app_evse_comm.c:16:6:app_evsecomm_logbuf_push	16	static
+egtn_app_evse_comm.c:25:6:app_evsecomm_search_evse_model	16	static
+egtn_app_evse_comm.c:83:6:app_evsecomm_framesearch	16	static
+egtn_app_evse_comm.c:125:6:app_evsecomm_frameinterpret	4	static
+egtn_app_evse_comm.c:130:6:app_evsecomm_frameprocess	8	static
+egtn_app_evse_comm.c:135:6:EGTN_APP_EVSECOMM_push_ringbuffer	16	static
+egtn_app_evse_comm.c:140:6:EGTN_APP_EVSECOMM_startup	8	static
+egtn_app_evse_comm.c:147:6:EGTN_APP_EVSECOMM_main	8	static
+egtn_app_evse_comm.c:158:6:EGTN_APP_EVSECOMM_process	8	static
